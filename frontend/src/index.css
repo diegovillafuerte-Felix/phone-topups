@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-slate-50 min-h-screen;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-200 rounded-full;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-400 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-500;
+}
+
+/* Card effect */
+.glass {
+  @apply bg-white border border-slate-200 shadow-sm;
+}
+
+/* Carrier card animations */
+.carrier-card {
+  @apply transition-all duration-300 transform;
+}
+
+.carrier-card:hover {
+  @apply -translate-y-1;
+}
+
+/* Amount button styles */
+.amount-btn {
+  @apply transition-all duration-200 transform hover:scale-105;
+}
+
+/* Package card */
+.package-card {
+  @apply transition-all duration-300;
+}
+
+.package-card:hover {
+  @apply shadow-md;
+}
+
+/* Input focus ring */
+input:focus {
+  @apply ring-2 ring-blue-500 ring-offset-2 ring-offset-white;
+}
+
+/* Success animation */
+@keyframes success-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+.success-animation {
+  animation: success-pulse 0.5s ease-in-out;
+}
+
+/* Loading spinner */
+.spinner {
+  @apply animate-spin rounded-full border-4 border-white/30 border-t-white;
+}
+
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
